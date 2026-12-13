@@ -1,9 +1,12 @@
+<<<<<<< HEAD
 Xinux otimizações Xavier para Linux!
 
 Tudo relacionado a otimização avançada no seu Linux para sua empresa uso pessoal ou para seus jogos.
 
  Appimage é útil para uso em Live mode, e versões DEB e RPM para sua distribuição favorita.
 
+=======
+>>>>>>> 1911087 (Atualiza empacotamento, limpeza de cache e documentação)
 # Aviso de Isenção de Responsabilidade e Licenciamento
 
 ## 1. Aviso de Isenção de Responsabilidade (Disclaimer)
@@ -27,4 +30,8 @@ Este projeto é distribuído sob a licença **GNU General Public License v3.0 (G
 * **Liberdade de redistribuição:** Você pode redistribuir cópias do software original ou de versões modificadas.
 * **Copyleft (mesma licença):** Caso você distribua versões modificadas ou obras derivadas baseadas neste código, elas também devem ser licenciadas sob a **GPLv3**, mantendo os avisos de direitos autorais e de licença originais e disponibilizando o código-fonte correspondente.
 
+<<<<<<< HEAD
 *(Nota: Aplicativos, drivers, pacotes, modelos, temas ou scripts de terceiros mencionados, baixados ou integrados pelo usuário por meio do software possuem suas próprias licenças e termos de uso, definidos por seus respectivos autores ou mantenedores.)*
+=======
+*(Nota: Aplicativos, drivers, pacotes, modelos, temas ou scripts de terceiros mencionados, baixados ou integrados pelo usuário por meio do software possuem suas próprias licenças e termos de uso, definidos por seus respectivos autores ou mantenedores.)*
+>>>>>>> 1911087 (Atualiza empacotamento, limpeza de cache e documentação)

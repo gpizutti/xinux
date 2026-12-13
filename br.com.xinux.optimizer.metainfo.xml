@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>br.com.xinux.optimizer</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Xinux</name>
+  <summary>Otimizador completo de ZRAM, BTRFS, GRUB, Navegadores e Manutenção do Sistema</summary>
+
+  <description>
+    <p>
+      O Xinux é uma ferramenta gráfica moderna em GTK4 e Libadwaita desenvolvida por Xavier para extrair o máximo de desempenho e estabilidade do seu sistema Linux.
+    </p>
+    <p>Principais recursos incluídos:</p>
+    <ul>
+      <li>Configuração inteligente de ZRAM e Swapfile de apoio conforme o hardware detectado</li>
+      <li>Monitoramento em tempo real da compressão de memória (mm_stat)</li>
+      <li>Análise de blocos (compsize) e compressão transparente para partições BTRFS</li>
+      <li>Editor visual do menu e parâmetros do GRUB</li>
+      <li>Limpeza segura de cache de navegadores, pacotes órfãos e reparo do APT/DNF/Pacman</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">br.com.xinux.optimizer.desktop</launchable>
+
+  <url type="homepage">https://github.com/gpizutti/xinux</url>
+  <url type="bugtracker">https://github.com/gpizutti/xinux/issues</url>
+  <url type="donation">https://link.mercadopago.com.br/xinux</url>
+  <developer id="io.github.gpizutti">
+    <name>Xavier (gpizutti)</name>
+  </developer>
+
+  <releases>
+    <release version="0.8.0-beta" date="2026-12-12">
+      <description>
+        <p>Versão Beta 0.8 do Xinux com suporte a ZRAM, Monitor, BTRFS, GRUB e Manutenção.</p>
+      </description>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1" />
+</component>

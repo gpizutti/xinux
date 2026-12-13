@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build e Empacotamento Xinux
+build/
+build_root/
+dist/
+dist_packages/
+Xinux.AppDir/
+appimagetool
+
+# IDEs / Editores
+.vscode/
+.idea/
+
