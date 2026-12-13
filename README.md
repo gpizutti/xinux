@@ -4,6 +4,8 @@ Tudo relacionado a otimização avançada no seu Linux para sua empresa uso pess
 
  Appimage é útil para uso em Live mode, e versões DEB e RPM para sua distribuição favorita.
 
+ Acesse https://github.com/gpizutti/xinux/tree/main/dist_packages para binários compilados
+
 # Aviso de Isenção de Responsabilidade e Licenciamento
 
 ## 1. Aviso de Isenção de Responsabilidade (Disclaimer)
