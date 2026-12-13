@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Xinux
+Comment=Otimizador de ZRAM, BTRFS, GRUB, Navegadores e Manutenção do Xavier
+Exec=xinux
+Icon=xinux
+Terminal=false
+Type=Application
+Categories=System;Monitor;
+Keywords=zram;swap;btrfs;grub;limpeza;xinux;
+StartupWMClass=br.com.xinux.optimizer
